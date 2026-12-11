@@ -32,7 +32,7 @@ All component declarations are grouped in the `alulib` package (`alulib.vhd`).
 | **CLAC** | `0xx0000` | `0` | `xx` | `0` | `00` | `0` | `0` (`0x00`) |
 | **INAC** | `0xx1001` | `0` | `xx` | `1` | `00` | `1` | `ac + 1` |
 | **MOVR** | `0xx0100` | `0` | `xx` | `0` | `10` | `0` | `db` |
-| **LDAC** | `0xx0001` | `0` | `xx` | `0` | `00` | `1` | `ac` |
+| **LDAC** | `0xx0100` | `0` | `xx` | `0` | `10` | `0` | `db` |
 | **ADD** | `0xx0101` | `0` | `xx` | `0` | `10` | `1` | `ac + db` |
 | **SUB** | `0xx1011` | `0` | `xx` | `1` | `01` | `1` | `ac - db` (`ac + not db + 1`) |
 | **AND** | `100xxxx` | `1` | `00` | `x` | `xx` | `x` | `ac and db` |
