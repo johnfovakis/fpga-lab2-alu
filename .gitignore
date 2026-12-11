@@ -1,0 +1,44 @@
+# Intel Quartus Prime build and simulation artifacts
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+.qsys_edit/
+
+*.qws
+*.bak
+*.rpt
+*.sof
+*.pof
+*.jic
+*.rbf
+*.jam
+*.jbc
+*.ekp
+*.pin
+*.summary
+*.smsg
+*.done
+*.qdf
+*.cmp
+*.bsf
+*.inc
+*.vho
+*.vo
+*_nativelink_simulation*
+transcript
+vsim.wlf
+modelsim.ini
+
+# Course and report documents
+Lab2_22212.docx
+Lab2_22212.pdf
+Lab2_FPGA.docx
+Lab2_FPGA.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
